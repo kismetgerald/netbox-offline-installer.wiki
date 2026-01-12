@@ -30,8 +30,8 @@ You build a package on a system with internet access, then transfer it to your s
 ## Quick Navigation
 
 ### Getting Started
-- **[Installation Guide](Installation-Guide)** - Complete installation instructions from build to deployment
-- **[Configuration Reference](Configuration-Reference)** - All configuration options explained
+- **[Installation Guide](01-‐-Installation-Guide)** - Complete installation instructions from build to deployment
+- **[Configuration Reference](02-‐-Configuration-Reference)** - All configuration options explained
 - **[Quick Start Example](#quick-start)** - Get NetBox running in 30 minutes
 
 ### Managing NetBox
