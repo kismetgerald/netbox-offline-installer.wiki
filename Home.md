@@ -59,18 +59,21 @@ You build a package on a system with internet access, then transfer it to your s
 
 ---
 
+
 ## Quick Start
 
 Get NetBox running on an air-gapped RHEL system in three phases:
 
 ### Phase 1: Build Package (Online System)
 
-**Where:** On a RHEL system with internet access.
-**What:** Downloads all NetBox files and packages them for offline use.
+**Where:** On a RHEL system with internet access
+
+**What:** Downloads all NetBox files and packages them for offline use
 
 ```bash
 # On internet-connected RHEL 8/9 system
 sudo ./netbox-installer.sh build
+
 # Output: ./dist/netbox-offline-rhel9-v4.4.9.tar.gz
 ```
 
