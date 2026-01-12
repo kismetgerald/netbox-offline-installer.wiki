@@ -108,7 +108,7 @@ sudo ./netbox-installer.sh install -p .
 
 **Result:** NetBox accessible at `http://your-server-ip/` with a secure, fully configured installation.
 
-See [Installation Guide](01---Installation-Guide) for detailed step-by-step instructions.
+See [Installation Guide](01-%E2%80%90-Installation-Guide) for detailed step-by-step instructions.
 
 ---
 
