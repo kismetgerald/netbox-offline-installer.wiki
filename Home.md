@@ -23,8 +23,11 @@ NetBox Offline Installer provides complete lifecycle management for NetBox in se
 You build a package on a system with internet access, then transfer it to your secure network where systems don't have internet. Everything NetBox needs is included in the package.
 
 **Current Version:** v0.0.1
+
 **Supported Operating Systems:** RHEL 8.10, RHEL 9.x
+
 **NetBox Version:** 4.4.x
+
 **License:** MIT (free and open source)
 
 ## Quick Navigation
