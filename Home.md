@@ -35,24 +35,24 @@ You build a package on a system with internet access, then transfer it to your s
 - **[Quick Start Example](#quick-start)** - Get NetBox running in 30 minutes
 
 ### Managing NetBox
-- **[Update & Rollback](Update-and-Rollback)** - Upgrade NetBox versions and rollback when needed
-- **[Backup & Restore](Backup-and-Restore)** - Backup strategies and disaster recovery
+- **[Update & Rollback](03-‐-Update-and-Rollback)** - Upgrade NetBox versions and rollback when needed
+- **[Backup & Restore](04-‐-Backup-and-Restore)** - Backup strategies and disaster recovery
 - **[Uninstall Process](Uninstall-Process)** - Complete NetBox removal procedures
 
 ### Security & Compliance
-- **[Security Hardening](Security-Hardening)** - SELinux, FAPolicyD, SSL/TLS, and credential management
-- **[STIG Compliance](STIG-Compliance)** - DISA STIG assessment and RMF requirements
-- **[Database Modes](Database-Modes)** - Local vs remote PostgreSQL configuration
+- **[Security Hardening](05-‐-Security-Hardening)** - SELinux, FAPolicyD, SSL/TLS, and credential management
+- **[STIG Compliance](08-‐-STIG-Compliance)** - DISA STIG assessment and RMF requirements
+- **[Database Modes](06-‐-Database-Modes)** - Local vs remote PostgreSQL configuration
 
 ### Advanced Topics
-- **[VM Snapshots](VM-Snapshots)** - VMware and XCP-ng integration
-- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
-- **[API Reference](API-Reference)** - Command-line interface and scripting
-- **[Logging System](Logging-System)** - Log format, levels, and debugging
+- **[VM Snapshots](07-‐-VM-Snapshots)** - VMware and XCP-ng integration
+- **[Troubleshooting](09-‐-Troubleshooting)** - Common issues and solutions
+- **[API Reference](10-‐-API-Reference)** - Command-line interface and scripting
+- **[Logging System](12-‐-Logging-System)** - Log format, levels, and debugging
 
 ### Reference
-- **[FAQ](FAQ)** - Frequently asked questions
-- **[Release Notes](Release-Notes)** - Version history and changes
+- **[FAQ](13-‐-FAQ)** - Frequently asked questions
+- **[Release Notes](14-‐-Release-Notes)** - Version history and changes
 
 ---
 
