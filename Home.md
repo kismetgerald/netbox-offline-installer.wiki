@@ -33,29 +33,29 @@ You build a package on a system with internet access, then transfer it to your s
 ## Quick Navigation
 
 ### Getting Started
-- **[Installation Guide](01-‐-Installation-Guide)** - Complete installation instructions from build to deployment
-- **[Configuration Reference](02-‐-Configuration-Reference)** - All configuration options explained
+- **[Installation Guide](01-%E2%80%90-Installation-Guide)** - Complete installation instructions from build to deployment
+- **[Configuration Reference](02-%E2%80%90-Configuration-Reference)** - All configuration options explained
 - **[Quick Start Example](#quick-start)** - Get NetBox running in 30 minutes
 
 ### Managing NetBox
-- **[Update & Rollback](03-‐-Update-and-Rollback)** - Upgrade NetBox versions and rollback when needed
-- **[Backup & Restore](04-‐-Backup-and-Restore)** - Backup strategies and disaster recovery
+- **[Update & Rollback](03-%E2%80%90-Update-and-Rollback)** - Upgrade NetBox versions and rollback when needed
+- **[Backup & Restore](04-%E2%80%90-Backup-and-Restore)** - Backup strategies and disaster recovery
 - **[Uninstall Process](Uninstall-Process)** - Complete NetBox removal procedures
 
 ### Security & Compliance
-- **[Security Hardening](05-‐-Security-Hardening)** - SELinux, FAPolicyD, SSL/TLS, and credential management
-- **[STIG Compliance](08-‐-STIG-Compliance)** - DISA STIG assessment and RMF requirements
-- **[Database Modes](06-‐-Database-Modes)** - Local vs remote PostgreSQL configuration
+- **[Security Hardening](05-%E2%80%90-Security-Hardening)** - SELinux, FAPolicyD, SSL/TLS, and credential management
+- **[STIG Compliance](08-%E2%80%90-STIG-Compliance)** - DISA STIG assessment and RMF requirements
+- **[Database Modes](06-%E2%80%90-Database-Modes)** - Local vs remote PostgreSQL configuration
 
 ### Advanced Topics
-- **[VM Snapshots](07-‐-VM-Snapshots)** - VMware and XCP-ng integration
-- **[Troubleshooting](09-‐-Troubleshooting)** - Common issues and solutions
-- **[API Reference](10-‐-API-Reference)** - Command-line interface and scripting
-- **[Logging System](12-‐-Logging-System)** - Log format, levels, and debugging
+- **[VM Snapshots](07-%E2%80%90-VM-Snapshots)** - VMware and XCP-ng integration
+- **[Troubleshooting](09-%E2%80%90-Troubleshooting)** - Common issues and solutions
+- **[API Reference](10-%E2%80%90-API-Reference)** - Command-line interface and scripting
+- **[Logging System](12-%E2%80%90-Logging-System)** - Log format, levels, and debugging
 
 ### Reference
-- **[FAQ](13-‐-FAQ)** - Frequently asked questions
-- **[Release Notes](14-‐-Release-Notes)** - Version history and changes
+- **[FAQ](13-%E2%80%90-FAQ)** - Frequently asked questions
+- **[Release Notes](14-%E2%80%90-Release-Notes)** - Version history and changes
 
 ---
 
