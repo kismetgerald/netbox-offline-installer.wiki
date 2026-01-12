@@ -90,9 +90,11 @@ sudo ./netbox-installer.sh build
 - RHEL 9: ~191MB
 - RHEL 8: ~203MB
 
+
 ### Phase 3: Install NetBox (Offline System)
 
 **Where:** On your air-gapped RHEL system
+
 **What:** Installs and configures NetBox completely offline
 
 ```bash
@@ -106,9 +108,10 @@ sudo ./netbox-installer.sh install -p .
 
 **Result:** NetBox accessible at `http://your-server-ip/` with a secure, fully configured installation.
 
-See [Installation Guide](Installation-Guide) for detailed step-by-step instructions.
+See [Installation Guide](01---Installation-Guide) for detailed step-by-step instructions.
 
 ---
+
 
 ## Key Features
 
