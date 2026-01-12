@@ -5,10 +5,6 @@ As alluded to in the [README](https://github.com/kismetgerald/netbox-offline-ins
 
 This Wiki is still under construction, so new pages are being added.  Please check back again, in case something you're looking for isn't up yet.  Thanks again for showing interest, I hope you find some use.  
 
-# Home
-
-Welcome to the comprehensive documentation for **NetBox Offline Installer** - a production-ready system for deploying NetBox Community Edition on air-gapped RHEL 8/9 networks.
-
 ## What is NetBox?
 
 NetBox is an open-source tool for managing and documenting computer networks. Think of it as a central database where you can track:
