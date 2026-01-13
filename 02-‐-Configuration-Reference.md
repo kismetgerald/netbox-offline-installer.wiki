@@ -243,29 +243,26 @@ DB_MODE="local"
 | ✅ Small to medium deployment | ✅ Multiple applications share database server |
 
 **Local mode diagram:**
-```
-┌─────────────────────────────┐
-│      NetBox Server          │
-│                             │
-│  ┌──────────┐  ┌─────────┐ │
-│  │  NetBox  │─▶│PostgreSQL│ │
-│  │   App    │  │ Database │ │
-│  └──────────┘  └─────────┘ │
-└─────────────────────────────┘
+```mermaid
+graph TB
+    subgraph "NetBox Server"
+        NetBox[NetBox App]
+        PostgreSQL[PostgreSQL Database]
+        NetBox -->|connects to| PostgreSQL
+    end
 ```
 
 **Remote mode diagram:**
+```mermaid
+graph LR
+    subgraph "NetBox Server"
+        NetBox[NetBox App]
+    end
+    subgraph "Database Server"
+        PostgreSQL[PostgreSQL Database]
+    end
+    NetBox -->|network connection| PostgreSQL
 ```
-┌──────────────────┐         ┌─────────────────┐
-│  NetBox Server   │         │  Database Server│
-│                  │         │                 │
-│  ┌──────────┐   │         │  ┌─────────┐   │
-│  │  NetBox  │───┼────────▶│  │PostgreSQL│   │
-│  │   App    │   │ Network │  │ Database │   │
-│  └──────────┘   │         │  └─────────┘   │
-└──────────────────┘         └─────────────────┘
-```
-
 ### `DB_HOST`
 
 **What it is:** Hostname or IP address of PostgreSQL server
