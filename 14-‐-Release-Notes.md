@@ -141,6 +141,7 @@ Initial production release of NetBox Offline Installer, providing complete lifec
 25. Debug logging for version selection
 
 **Phase 2 Fixes (26-52):**
+
 26. Python version enforcement during installation
 27. Move superuser password prompt to start
 28. Add component context to permission messages
