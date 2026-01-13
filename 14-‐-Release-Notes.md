@@ -258,8 +258,11 @@ Initial production release of NetBox Offline Installer, providing complete lifec
 ### Contributors
 
 **Created by:** Kismet Agbasi (KismetG17@gmail.com)
+
 **AI Collaborator:** Claude Code (Anthropic, integrated with VS Code)
+
 **License:** MIT
+
 **Repository:** https://github.com/kismetgerald/netbox-offline-installer
 
 ### Acknowledgments
