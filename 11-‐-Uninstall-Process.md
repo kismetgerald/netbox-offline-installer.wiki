@@ -1,5 +1,3 @@
-# Uninstall Process
-
 This guide explains how to completely remove NetBox from your system.
 
 **Important:** Uninstallation is **permanent and irreversible** (unless you have backups). Make sure you have a recent backup before proceeding.
