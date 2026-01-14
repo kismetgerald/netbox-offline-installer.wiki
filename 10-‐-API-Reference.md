@@ -1,5 +1,3 @@
-# API Reference
-
 This page documents the command-line interface (CLI) for the NetBox Offline Installer. Use these commands for scripting, automation, and advanced workflows.
 
 **Quick Navigation:**
