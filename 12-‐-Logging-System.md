@@ -1,5 +1,3 @@
-# 12 - Logging System
-
 The NetBox Offline Installer implements a comprehensive logging system that captures all installation, update, and maintenance activities. This page explains the log format, log levels, file locations, and how to use logs for troubleshooting.
 
 ## Table of Contents
