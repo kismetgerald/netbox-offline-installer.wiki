@@ -1,5 +1,3 @@
-# Database Modes
-
 **Purpose:** Choose between local or remote PostgreSQL database for NetBox
 
 [← Back to Home](/kismetgerald/netbox-offline-installer/wiki)
