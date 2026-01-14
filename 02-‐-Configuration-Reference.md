@@ -1,5 +1,3 @@
-# Configuration Reference
-
 Complete documentation of all configuration options for NetBox Offline Installer.
 
 ## Table of Contents
