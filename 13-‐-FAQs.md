@@ -1,5 +1,3 @@
-# 13 - FAQs (Frequently Asked Questions)
-
 Common questions and answers about the NetBox Offline Installer.
 
 ## Table of Contents
