@@ -1,5 +1,3 @@
-# Update and Rollback
-
 **Purpose:** Learn how to safely update NetBox to newer versions and rollback if needed
 
 [← Back to Home](/kismetgerald/netbox-offline-installer/wiki)
