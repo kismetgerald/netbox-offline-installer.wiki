@@ -1,5 +1,3 @@
-# Security Hardening
-
 **Purpose:** Understand the security features built into the NetBox installer
 
 [← Back to Home](/kismetgerald/netbox-offline-installer/wiki)
