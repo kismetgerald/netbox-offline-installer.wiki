@@ -1,5 +1,3 @@
-# Backup and Restore
-
 **Purpose:** Learn how to protect your NetBox data with backups and restore when needed
 
 [← Back to Home](/kismetgerald/netbox-offline-installer/wiki)
