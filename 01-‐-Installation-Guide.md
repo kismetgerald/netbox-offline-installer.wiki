@@ -1,5 +1,3 @@
-# Installation Guide
-
 Complete instructions for building and installing NetBox on air-gapped RHEL 8/9 systems.
 
 ## Table of Contents
