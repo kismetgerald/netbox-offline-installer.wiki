@@ -1,5 +1,3 @@
-# STIG Compliance
-
 **Purpose:** Understand DISA STIG assessment and RMF compliance features
 
 [← Back to Home](/kismetgerald/netbox-offline-installer/wiki)
